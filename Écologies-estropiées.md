@@ -1,7 +1,7 @@
 # Écologies estropiées par Emma Bigé
 (version en français un peu plus facile à lire)
 
-Revenir à la [page principale](index)
+Revenir à la [page principale](ecologies-crip)
 
 ## De quoi on parle dans cet article
 
